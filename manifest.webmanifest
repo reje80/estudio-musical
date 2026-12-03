@@ -1,7 +1,7 @@
 {
   "name": "Estudio Musical",
   "short_name": "Estudio",
-  "description": "Afinador, metrónomo y acordes para practicar música.",
+  "description": "Afinador, metrónomo, acordes y escalas para practicar música.",
   "lang": "es",
   "start_url": "./index.html",
   "scope": "./",

@@ -1,7 +1,8 @@
-const CACHE_NAME = 'estudio-musical-pwa-v1';
+const CACHE_NAME = 'estudio-musical-pwa-v2';
 const SHELL = [
   './',
   './index.html',
+  './chord-positions.js',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
@@ -12,6 +13,7 @@ self.addEventListener('install', event => {
   event.waitUntil(
     caches.open(CACHE_NAME)
       .then(cache => cache.addAll(SHELL))
+      .catch(error => { console.error('Precarga PWA:', error); throw error; })
       .then(() => self.skipWaiting())
   );
 });
